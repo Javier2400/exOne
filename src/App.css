@@ -1,0 +1,10 @@
+.app {
+    background-color: black;
+}
+
+.app__content {
+    padding: 0 40px;
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}

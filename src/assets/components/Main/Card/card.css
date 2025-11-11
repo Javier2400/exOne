@@ -1,0 +1,37 @@
+.card {
+    width: 100%;
+}
+
+.card__img {
+    height: 25rem;
+}
+
+.card__title {
+    font-size: 3.6rem;
+}
+
+.card__text {
+    margin-top: 4rem;
+}
+
+.card__btn {
+    background-color: #fff;
+}
+
+.card__btn:hover {
+    color: #fff;
+}
+
+.card__delete-btn {
+    display: none;
+}
+
+.card__like-btn {
+    width: 18px;
+}
+
+@media (max-width: 768px) {
+    .card__img {
+        height: auto;
+    }
+}

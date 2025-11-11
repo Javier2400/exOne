@@ -1,0 +1,29 @@
+.header {
+    color: rgb(255, 255, 255);
+    min-height: 120px;
+    font-family: "Inter", Arial, Helvetica, sans-serif;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid rgba(84, 84, 84, 84);
+    justify-content: flex-start;
+}
+
+.header__logo {
+    width: 169px;
+    height: 33px;
+    object-fit: contain;
+}
+.banner {
+    min-height: 120px;
+    font-family: "Inter", Arial, sans-serif;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid rgba(84, 84, 84, 0.7);
+}
+
+
+.banner__logo {
+    width: 173px;
+    height: 33px;
+    object-fit: contain;
+}

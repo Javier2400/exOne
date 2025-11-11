@@ -1,0 +1,9 @@
+.card-container {
+    display: flex;
+    justify-content: center;
+}
+
+.card-container__list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
