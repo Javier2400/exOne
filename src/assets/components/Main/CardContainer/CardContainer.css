@@ -1,9 +1,19 @@
 .card-container {
+    font-family: "Inter", Arial, sans-serif;
+    border-radius: 10px;
+    overflow: hidden;
     display: flex;
-    justify-content: center;
+    flex-direction: column;
+    position: relative;
+
 }
 
 .card-container__list {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(auto-fit, 282px);
+    justify-content: center;
+    grid-gap: 20px 17px;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
 }

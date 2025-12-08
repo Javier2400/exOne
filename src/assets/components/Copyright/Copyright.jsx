@@ -1,6 +1,6 @@
 import { useContext } from "react";
 import { useState } from "react";
-import { AppContext } from "./components/Content/AppContext";
+import { AppContext } from "../Content/AppContext";
 function Copyright() {
     const { b1 } = useContext(AppContext);
     return (  

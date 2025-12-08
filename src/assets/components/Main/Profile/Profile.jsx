@@ -1,39 +1,31 @@
 import "./Profile.css";
-import profilePic from "../../logo/jax.jpeg"; 
+import profilePic from "../../logo/jax.jpeg";
 
-const Profile = () => {
+const Profile = ({ openAddModal }) => {
   return (
-    <main className="main-content">
-      <section className="traveler-profile site__section">
-        <img
-          className="traveler-profile__image"
-          src={profilePic} 
-          alt="Avatar"
-        />
+    <section className="traveler-profile site__section">
+      <img className="traveler-profile__image" src={profilePic} alt="Avatar" />
 
-        <div className="traveler-profile__details">
-          <h1 className="traveler-profile__name">quaso</h1>
-
-          <button
-            aria-label="Edit traveler profile"
-            className="traveler-profile__edit-btn"
-            type="button"
-          ></button>
-
-          <p className="traveler-profile__bio">PhD in Information Technology</p>
-        </div>
+      <div className="traveler-profile__details">
+        <h1 className="traveler-profile__name">quaso</h1>
 
         <button
-          aria-label="Add new place"
-          className="traveler-profile__add-place-btn"
+          aria-label="Edit traveler profile"
+          className="traveler-profile__edit-btn"
           type="button"
         ></button>
-      </section>
 
-      <section className="places-gallery site__section">
-        <ul className="places-gallery__list"></ul>
-      </section>
-    </main>
+        <p className="traveler-profile__bio">PhD in Information Technology</p>
+      </div>
+
+      {/* ESTE BOTÓN ABRE EL MODAL */}
+      <button
+        aria-label="Add new place"
+        className="traveler-profile__add-place-btn"
+        type="button"
+        onClick={openAddModal}
+      ></button>
+    </section>
   );
 };
 

@@ -9,11 +9,6 @@ function Jumbotron({texto}) {
             <p>Jumbotron</p>
             <h1>{texto}</h1>
             <h1 className="jumbotron__title jumbotron__title--purple">{c1}</h1>
-            <button
-            onClick={() => {
-                setB1("derechos de autor por adabada");
-            }}>click copy
-            </button>
         </>
     );
 }

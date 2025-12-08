@@ -7,7 +7,6 @@ const Main = (props) => {
         <main className="Main">
             <section className="traveler">
                 <Profile />
-                <Jumbotron />
             </section>
             <section className="gallery">
                 <CardContainer cards={cards} />

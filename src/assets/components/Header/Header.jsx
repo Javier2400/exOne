@@ -1,6 +1,6 @@
 import "./Header.css";
-import Copyright from "../../Copyright";
-import logo from "../logo/jax.jpeg";
+import Copyright from "../Copyright/Copyright.jsx";
+import logo from "../logo/logo-mexico.jpeg";
 
 function Header({ setX1 }) {
     return (
