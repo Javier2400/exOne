@@ -1,5 +1,5 @@
 import { useState } from "react";
-import "./Card.css";
+import "./card.css";
 
 
 const Card = ({ card, onDelete, onLike }) => {
